@@ -3,3 +3,7 @@
 - Test
 - Approve
 
+## Release checklist
+- Review
+- Test
+- Approve
